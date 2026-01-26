@@ -1,4 +1,5 @@
 # 🎆 DiwaliDarts – Market Trends Python Analysis
+![Background Image](https://github.com/MadhurDwivedi/DiwaliDarts-Market_Trends_Python_Analysis/blob/main/Background%20Image.png)
 ## 📌 Project Objective
 The objective of this project is to analyze Diwali season sales data to uncover customer purchasing behavior, demographic trends, and product preferences using Python-based exploratory data analysis.
 
